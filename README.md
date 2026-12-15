@@ -2,12 +2,7 @@
 Task 2: Interactive phishing awareness training module (single HTML file, no dependencies).
 
 **Live demo:** https://paaveshpradish05-beep.github.io/CodeAlpha_PhishingAwareness/
-![demo](screenshot1.png)
-![demo](screenshot2.png)
-![demo](screenshot3.png)
-![demo](screenshot4.png)
-![demo](screenshot5.png)
-![demo](screenshot6.png)
+
 
 Open `index.html` in any browser, or host it free with GitHub Pages (Settings > Pages > main branch).
 
